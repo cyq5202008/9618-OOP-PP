@@ -1,0 +1,34 @@
+Arr = [1,2,3,4,5,6,7,8,9,10] #Array of size 10 of integer
+BeginningIndex = 0 #Integer
+EndingIndex = len(Arr) - 1 #Integer
+item = 5 #Integer
+Found = False #Boolean
+while Found == False:
+    mid = (EndingIndex+BeginningIndex) // 2
+    if Arr[mid] == item :
+        Found = True
+        print("value is in", mid)
+    elif item < Arr[mid]:
+        EndingIndex = mid - 1
+    else: 
+        BeginningIndex = mid + 1
+
+# DECLARE Arr : ARRAY [0:9] OF INTEGER
+# DECLARE BeginningIndex, EndingIndex,item : INTEGER
+# DECLARE Found : BOOLEAN
+# BeginningIndex <- 0
+# EndingIndex <- LENGTH(Arr) - 1
+# item <- 5
+# Found <- False
+# while Found = False DO
+#     mid <- (EndingIndex+BeginningIndex) DIV 2
+#     if Arr[mid] = item THEN
+#         Found <- True
+#         print("value is in", mid)
+#     if item < Arr[mid] THEN
+#         EndingIndex <- mid - 1
+#     else: 
+#         BeginningIndex <- mid + 1
+#     ENDIF
+#     ENDIF
+

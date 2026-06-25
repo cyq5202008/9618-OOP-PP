@@ -1,0 +1,25 @@
+Arr = [4,6,9,2,3,4]
+DECLARE i,x, Top, Upper, Lower : INTEGER
+DECLARE ARR : ARRAY [0:4] OF INTEGER
+DECLARE SWAP : BOOLEAN
+DECLARE Temp : INTEGER
+i <- 0
+x <- 0
+Upper <- 5
+Top <- 5
+Lower <- 0
+
+WHILE SWAP = True AND Top > Lower DO
+    SWAP <- False
+    FOR i <- 0 to TOP - 1 :
+        IF Arr[i] > Arr[i+1] THEN
+            Temp <- Arr[i]
+            Arr[i] <- Arr[i+1]
+            Arr[i+1] <- Temp
+            SWAP <- True
+        ENDIF
+    Next i
+    Top <- Top - 1 
+ENDWHILE
+        
+
